@@ -29,7 +29,7 @@ version = ver
 
 description = "Java Bindings for the OpenTelemetry Protocol (OTLP)"
 
-val grpcVersion = "1.85.1"
+val grpcVersion = "1.86.0"
 val protobufVersion = "4.36.2"
 
 repositories {
