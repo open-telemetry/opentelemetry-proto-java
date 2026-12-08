@@ -25,8 +25,8 @@ the `opentelemetry-proto` release version, e.g. `v1.5.0.1`
   the [Release workflow](https://github.com/open-telemetry/opentelemetry-proto-java/actions/workflows/release.yml)
   * Press the "Run workflow" button, then select the release branch from the dropdown list,
     e.g. `release/v1.8.0`, and click the "Run workflow" button below that.
-  * This workflow will publish artifacts to maven central and will publish a GitHub release with
-    auto-generated release notes.
+  * This workflow publishes artifacts to Maven Central, then generates the release notes and
+    publishes the GitHub release.
 
 ## Credentials
 
